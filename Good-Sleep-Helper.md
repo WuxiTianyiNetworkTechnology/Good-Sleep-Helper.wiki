@@ -1,0 +1,3 @@
+
+Good Sleep Helper is a noise detection tool for the surrounding environment before going to bed. Sleep suggests that the ambient sound is between 35 and 50 decibels. Sounds above this decibel may cause damage to the human body. This phenomenon is more prominent in infants and young children.
+Use this app to set reminders, check the number of decibels in the surrounding environment before going to bed, can effectively protect your physical and mental health.
